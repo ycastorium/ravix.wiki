@@ -20,3 +20,5 @@ The design is pretty simple, we will leverage the use of GenServers and Supervis
 * Counters
 * Timeseries
 * Topology Updates
+* Attachments
+* Clustering
