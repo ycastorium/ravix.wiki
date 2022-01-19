@@ -1,0 +1,22 @@
+Welcome to the Ravix wiki!
+
+# Current State
+
+Still building it, probably in two weeks or so i'll have a working CRUD driver. 
+
+# Design
+
+The design is pretty simple, we will leverage the use of GenServers and Supervisors, we have one master state GenServer who holds the basic configuration and two DynamicSupervisors, one to supervise the sessions GenServer and another one to supervise database specific network configurations GenServer. Other than that, everything else is stateless.
+
+# TODOs
+
+* ~~Configuration Reading~~
+* ~~Session Management~~
+* ~~Request Executors~~
+* ~~Create Document~~
+* Delete Document
+* Load Document
+* Queries Engine
+* Counters
+* Timeseries
+* Topology Updates
