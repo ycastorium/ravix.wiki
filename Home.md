@@ -15,6 +15,8 @@ The plan is to build a non-opinionated framework for the most part, however, i r
 * ~~Configuration Reading~~
 * ~~Session Management~~
 * ~~Request Executors~~
+* ~~Unsafe Server Connection~~
+* Authenticated Server Connection
 * ~~Create Document~~
 * Delete Document
 * Load Document
