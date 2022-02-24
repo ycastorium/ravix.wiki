@@ -16,11 +16,11 @@ The plan is to build a non-opinionated framework for the most part, however, i r
 * ~~Session Management~~
 * ~~Request Executors~~
 * ~~Unsafe Server Connection~~
-* Authenticated Server Connection
+* ~~Authenticated Server Connection~~
 * ~~Create Document~~
-* Delete Document
-* Load Document
-* Queries Engine
+* ~~Delete Document~~
+* ~~Load Document~~
+* _Queries Engine_ (it works, but i'm not happy)
 * Counters
 * Timeseries
 * Topology Updates
